@@ -7,14 +7,13 @@
 
 ## Integrantes do Grupo e Contribuições
 
-> **Atenção:** Preencham os nomes dos quatro integrantes e suas respectivas contribuições antes de enviar o arquivo ZIP pelo SIGAA.
-
 | Integrante | Contribuição |
 |---|---|
-| [PREENCHER: Integrante 1] | Modelagem do mapa (salas e passagens) e TAD `GrafoMapa` |
-| [PREENCHER: Integrante 2] | Implementação dos TADs `Pilha` e `Fila`, além da DFS e BFS |
-| [PREENCHER: Integrante 3] | Menu interativo no terminal e tratamento de erros/casos especiais |
-| [PREENCHER: Integrante 4] | Testes automatizados e documentação dos cenários no README |
+| BRENO CORDEIRO DE SOUZA | Modelagem do mapa (salas e passagens) e TAD `GrafoMapa` |
+| BRUNO BARRETO FERNANDES | Implementação dos TADs `Pilha` e `Fila` |
+| CRISTIANO RIBEIRO SILVA | Implementação das buscas DFS e BFS |
+| DERMIVAL BARBOSA DE OLIVEIRA FILHO | Menu interativo no terminal e validação dos cenários |
+| HEITOR ABREU TEIXEIRA DE LIMA | Testes automatizados e documentação no README |
 
 ---
 
